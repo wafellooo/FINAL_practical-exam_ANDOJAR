@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Final Practical</title>
+	<link rel="stylesheet" href="style.css">
+	<script src="script.js"></script>
+</head>
+<body>
+	<div class="login-form">
+	<h2>Login</h2>
+	<form class="login-container" name="myForm" onsubmit="return validateForm()">
+             <label for="email">Username</label><br>
+             <input class="email" type="email" id="username" name="email"><br>
+	     <span id="email-error" class="error-message"></span>
+             
+	     <label class="password" for="password">Password</label><br>
+             <input type="password" id="lname" name="lname">
+	     <p><span id="password-error" class="error-message"></span></p>
+	     <button onclick="showMessage()" id="button"class="button" type="submit">Login</button>
+	</form>
+	</div>
+</body>
+</html>
